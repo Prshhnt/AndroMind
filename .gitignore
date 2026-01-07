@@ -1,0 +1,234 @@
+# Comprehensive .gitignore for AndroMind project
+
+# Common
+*.log
+*.tmp
+*.temp
+temp/
+logs/
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+###################
+# .NET / Windows App
+###################
+
+# Build results
+[Dd]ebug/
+[Dd]ebugPublic/
+[Rr]elease/
+[Rr]eleases/
+x64/
+x86/
+[Ww][Ii][Nn]32/
+[Aa][Rr][Mm]/
+[Aa][Rr][Mm]64/
+bld/
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# Visual Studio
+.vs/
+*.rsuser
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# MSBuild
+*_i.c
+*_p.c
+*_h.h
+*.ilk
+*.meta
+*.obj
+*.iobj
+*.pch
+*.pdb
+*.ipdb
+*.pgc
+*.pgd
+*.rsp
+*.sbr
+*.tlb
+*.tli
+*.tlh
+*.tmp_proj
+*_wpftmp.csproj
+*.tlog
+*.vspscc
+*.vssscc
+.builds
+*.pidb
+*.svclog
+*.scc
+
+# NuGet
+*.nupkg
+*.snupkg
+**/[Pp]ackages/*
+!**/[Pp]ackages/build/
+*.nuget.props
+*.nuget.targets
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Package managers
+node_modules/
+jspm_packages/
+
+###################
+# Android
+###################
+
+# Gradle files
+.gradle/
+build/
+/captures
+.externalNativeBuild
+.cxx
+local.properties
+
+# Android Studio
+*.iml
+.idea/
+.navigation/
+captures/
+output.json
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google Services (Firebase)
+google-services.json
+
+# Android Signing
+signing.properties
+
+# NDK
+obj/
+
+# IntelliJ
+out/
+
+###################
+# Development Tools
+###################
+
+# JetBrains
+.idea/
+*.iws
+workspace.xml
+tasks.xml
+usage.statistics.xml
+dictionaries
+shelf/
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+###################
+# API Keys & Secrets
+###################
+
+# API Keys
+.env
+.env.local
+.env.*.local
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+
+# Certificates
+*.pfx
+*.p12
+
+###################
+# Build Artifacts
+###################
+
+# Distribution files
+dist/
+release/
+publish/
+*.zip
+*.tar.gz
+*.rar
+
+# Installation files  
+*.msi
+*.exe
+!scripts/*.exe
+*.dmg
+*.pkg
+
+###################
+# Documentation
+###################
+
+# Generated docs
+docs/_build/
+docs/api/
+*.pdf
+!docs/*.pdf
+
+###################
+# Temporary Files
+###################
+
+# Backup files
+*.bak
+*.backup
+*.swp
+*.swo
+*~
+
+# Cache
+.cache/
+*.cache
+
+# Temporary folders
+tmp/
+temp/
+.tmp/
+
+###################
+# OS Generated
+###################
+
+# Windows
+[Tt]humbs.db
+[Tt]humbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk

@@ -1,0 +1,9 @@
+# This is a placeholder file for the AndroMind Portal APK
+# The actual APK will be generated from the Android project and copied here during build
+
+# To build the real APK:
+# 1. Set up the Android portal project (fork from droidrun-portal)
+# 2. Run the build script: .\scripts\build-android.ps1
+# 3. The APK will be automatically copied to this location
+
+File created: $(Get-Date)

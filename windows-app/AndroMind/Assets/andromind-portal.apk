@@ -1,0 +1,7 @@
+# This is a placeholder file for the AndroMind Portal APK
+# In the actual implementation, this would be the compiled Android APK
+# The APK will be embedded as a resource in the Windows application
+
+Version: 1.0.0
+Package: com.andromind.portal
+Description: AndroMind Portal - Android Accessibility Service for device automation
